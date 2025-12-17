@@ -1,0 +1,6 @@
+numpy<2.0
+pandas
+yfinance
+scikit-learn
+torch
+matplotlib
